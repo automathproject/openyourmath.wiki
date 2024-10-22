@@ -15,7 +15,7 @@ Une structure particulière est utilisée.
 - elle est utilisable directement en LaTeX via les preambules proposés sur ce même [dépôt](https://github.com/smaxx73/Exercices). Un simple appel à l'identifiant uuid permet d'ajouter l'exercice dans sa feuille d'exercices.
 - elle permet un export aisé sous un format manipulable par une application web. 
 
-## Export en JSON
+## Formatage en JSON
 
 Un script convertit chaque fichier `uuid.tex`en `uuid.json` contenant les informations nécessaires à la description de l'exercice : quelques métadonnées (titre, auteur, thème...) et le contenu sous forme de texte et de formules. 
 
@@ -24,3 +24,7 @@ Chaque fichier JSON peut être exploité pour un affichage HTML.
 ## Affichage
 
 Chaque exercice peut être affiché par un navigateur internet dans une page web. L'application Openyourmath a pour objectif de gérer efficacement ces ressources dans une logique "enseignant" qui cherche des sources d'exercice pour construire ses supports pédagogiques et une logique "étudiant" qui cherche des exercices, avec ou sans solutions, pour travailler en autonomie. 
+
+## Export et multimodalité
+
+L'application doit pouvoir permettre d'afficher chaque ressource de manière lisible pour l'utilisateur depuis n'importe quel navigateur internet, sur petit ou grand écran. Elle favorise également le partage des sources pour pouvoir les modifier ou les personnaliser. Elle doit aussi offrir un maximum de flexibilité pour un export ou conversion dans un format différent qui conviendra à l'utilisateur. 
