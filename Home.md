@@ -18,3 +18,9 @@ Une structure particulière est utilisée.
 ## Export en JSON
 
 Un script convertit chaque fichier `uuid.tex`en `uuid.json` contenant les informations nécessaires à la description de l'exercice : quelques métadonnées (titre, auteur, thème...) et le contenu sous forme de texte et de formules. 
+
+Chaque fichier JSON peut être exploité pour un affichage HTML.
+
+## Affichage
+
+Chaque exercice peut être affiché par un navigateur internet dans une page web. L'application Openyourmath a pour objectif de gérer efficacement ces ressources dans une logique "enseignant" qui cherche des sources d'exercice pour construire ses supports pédagogiques et une logique "étudiant" qui cherche des exercices, avec ou sans solutions, pour travailler en autonomie. 
