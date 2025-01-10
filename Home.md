@@ -4,7 +4,7 @@ Cette application est destinée à l'usage des professeurs de mathématiques et 
 
 ## LaTeX
 
-Les enseignant-es utilisent généralement un éditeur Wysiwyg (Word ou OpenOffice par exemple) ou LaTeX. Le format le plus fonctionnel et interopérable étant sans nul doute LaTeX pour écrire des formules mathématiques, c'est le point d'entrée qui a été choisi ici. 
+Les enseignant-es utilisent généralement un éditeur Wysiwyg (Word ou OpenOffice par exemple) ou LaTeX. Par soucis d'interopérabilité, c'est le le langage LaTeX qui a été choisi comme point d'entrée. 
 
 ## Base d'exercices
 
