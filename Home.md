@@ -21,7 +21,7 @@ Une structure particulière est utilisée selon ce [template](https://github.com
 
 ## Affichage, ergonomie et fonctionnalités
 
-Chaque exercice peut être affiché par un navigateur internet dans une page web. L'application _Openyourmath _a pour objectif de gérer efficacement ces ressources dans une logique "enseignant" qui cherche des sources d'exercice pour construire ses supports pédagogiques et une logique "étudiant" qui cherche des exercices, avec ou sans solutions, pour travailler en autonomie. 
+Chaque exercice peut être affiché par un navigateur internet dans une page web. L'application _Openyourmath_ a pour objectif de gérer efficacement ces ressources dans une logique "enseignant" qui cherche des sources d'exercice pour construire ses supports pédagogiques et une logique "étudiant" qui cherche des exercices, avec ou sans solutions, pour travailler en autonomie. 
 
 L'application propose un moteur de recherche (insensible aux fautes de frappe) et une navigation par arborescence de mots clés ou chapitres. 
 
