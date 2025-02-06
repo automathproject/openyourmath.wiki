@@ -12,5 +12,5 @@ Chaque fichier JSON peut être exploité pour un affichage HTML.
 
 Le LaTeX est partiellement converti en HTML : 
 * Les formules restent en LaTeX et sont compilées en ligne via [KaTeX](https://katex.org/).
-* La structure est perdue au profit d'une liste linéaire de questions et réponses. 
+* La structure de texte (paragraphes, item...) est volontairement perdue au profit d'une liste linéaire de questions et réponses. 
 * Les images encodées en TikZ sont converties en SVG. 
