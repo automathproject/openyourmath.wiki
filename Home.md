@@ -2,7 +2,7 @@
 
 Cette application est destinée à l'usage des professeurs de mathématiques et des élèves / étudiants. Elle a pour objectif de regrouper un grand nombre de ressources de type "exercice de maths" utilisables dans un navigateur web et exportables dans des formats multiples.
 
-Le code source de l'application est ouvert sous licence libre. Les exercices ont des auteurs mais sont diffusé sous une licence MIT. 
+Le code source de l'application est ouvert sous licence libre. Les exercices ont des auteurs mais sont diffusés sous une licence MIT. 
 
 ## LaTeX
 
