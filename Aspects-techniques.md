@@ -1,3 +1,7 @@
+## Technologie utilisée
+
+L'application web est un site développé avec le framework [Svelte](https://svelte.dev/). Elle est actuellement déployée (février 2025) sur un VPS hébergé par OVH Cloud. 
+
 ## Formatage en JSON
 
 Un script convertit chaque fichier `uuid.tex`en `uuid.json` contenant les informations nécessaires à la description de l'exercice : quelques métadonnées (titre, auteur, thème...) et le contenu sous forme de texte et de formules. 
